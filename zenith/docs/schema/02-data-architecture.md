@@ -109,7 +109,7 @@ When a user runs `znt install <package>`:
 │  │    → visibility-scoped path discovery                          │  │
 │  │                                                                │  │
 │  │  DuckDB (in-memory or cache)                                   │  │
-│  │    → INSTALL lance FROM community; LOAD lance;                 │  │
+│  │    → INSTALL lance; LOAD lance;                                │  │
 │  │    → lance_vector_search(path_from_catalog, ...)               │  │
 │  │    → lance_fts(path_from_catalog, ...)                         │  │
 │  │    → lance_hybrid_search(path_from_catalog, ...)               │  │
@@ -422,7 +422,7 @@ DuckDB is **read-only** in this architecture. It queries Lance datasets whose pa
 ### Required Extensions
 
 ```sql
-INSTALL lance FROM community;
+INSTALL lance;
 LOAD lance;
 INSTALL httpfs;
 LOAD httpfs;

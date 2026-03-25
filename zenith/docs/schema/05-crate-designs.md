@@ -860,7 +860,7 @@ impl LakeReader {
     pub fn new(r2_config: &R2Config) -> Result<Self, LakeError> {
         let conn = Connection::open_in_memory()?;
         conn.execute_batch("
-            INSTALL lance FROM community; LOAD lance;
+            INSTALL lance; LOAD lance;
             INSTALL httpfs; LOAD httpfs;
         ")?;
         conn.execute_batch(&format!("

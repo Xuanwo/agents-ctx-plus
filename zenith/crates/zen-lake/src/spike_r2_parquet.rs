@@ -932,7 +932,7 @@ fn spike_read_manifest_check_freshness() {
 /// Create a DuckDB connection with lance extension loaded.
 fn lance_conn() -> Connection {
     let conn = Connection::open_in_memory().expect("Failed to open DuckDB");
-    conn.execute_batch("INSTALL lance FROM community; LOAD lance;")
+    conn.execute_batch("INSTALL lance; LOAD lance;")
         .expect("Failed to install/load lance extension");
     conn
 }

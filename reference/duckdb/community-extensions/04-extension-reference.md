@@ -36,7 +36,7 @@
 | `h3` | Hierarchical hexagonal geospatial indexing | `INSTALL h3 FROM community` |
 | `json_schema` | Validate JSON with JSON schemas | `INSTALL json_schema FROM community` |
 | `jsonata` | JSONata expression language for JSON querying | `INSTALL jsonata FROM community` |
-| `lance` | Query Lance datasets | `INSTALL lance FROM community` |
+| `lance` | Query Lance datasets | `INSTALL lance` |
 | `markdown` | Read/write Markdown files with block-level parsing | `INSTALL markdown FROM community` |
 | `nanoarrow` | Apache Arrow IPC format consumption/production | `INSTALL nanoarrow FROM community` |
 | `pst` | Read Microsoft PST files (emails, contacts, appointments) | `INSTALL pst FROM community` |
@@ -187,7 +187,7 @@ duckdb -c "
 duckdb -c "
     INSTALL yaml FROM community;
     INSTALL jsonata FROM community;
-    INSTALL lance FROM community;
+    INSTALL lance;
     INSTALL zipfs FROM community;
 "
 

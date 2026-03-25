@@ -790,7 +790,7 @@ fn spike_r2_embedding_parquet() {
 /// Helper: create a DuckDB connection with the lance community extension loaded.
 fn lance_conn() -> Connection {
     let conn = Connection::open_in_memory().expect("failed to open DuckDB");
-    conn.execute_batch("INSTALL lance FROM community; LOAD lance;")
+    conn.execute_batch("INSTALL lance; LOAD lance;")
         .expect("failed to install/load lance extension");
     conn
 }
@@ -1069,7 +1069,7 @@ fn spike_lance_on_r2() {
     }
 
     let conn = Connection::open_in_memory().unwrap();
-    conn.execute_batch("INSTALL lance FROM community; LOAD lance;")
+    conn.execute_batch("INSTALL lance; LOAD lance;")
         .unwrap();
 
     let ts = std::time::SystemTime::now()

@@ -817,7 +817,7 @@ async fn spike_catalog_to_lance_search_e2e() {
     // 4. DuckDB: search the Lance dataset
     let duckdb_conn = duckdb::Connection::open_in_memory().unwrap();
     duckdb_conn
-        .execute_batch("INSTALL lance FROM community; LOAD lance;")
+        .execute_batch("INSTALL lance; LOAD lance;")
         .unwrap();
 
     let query_emb = synth_emb(0); // should match "spawn"
@@ -975,7 +975,7 @@ async fn spike_three_tier_search() {
     // Search across visible Lance datasets
     let duckdb_conn = duckdb::Connection::open_in_memory().unwrap();
     duckdb_conn
-        .execute_batch("INSTALL lance FROM community; LOAD lance;")
+        .execute_batch("INSTALL lance; LOAD lance;")
         .unwrap();
 
     let query_emb = synth_emb(0); // matches pub_func_a

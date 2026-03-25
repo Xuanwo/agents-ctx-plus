@@ -637,7 +637,7 @@ Spike 0.5 revealed two critical issues with the original Parquet + VSS HNSW appr
 
 ### Lance as the Storage Layer
 
-[Lance](https://lance.org) is an open lakehouse format designed for ML/AI workloads. The DuckDB community extension (`INSTALL lance FROM community`) provides native SQL access to Lance datasets with built-in search:
+[Lance](https://lance.org) is an open lakehouse format designed for ML/AI workloads. The DuckDB community extension (`INSTALL lance`) provides native SQL access to Lance datasets with built-in search:
 
 | Capability | Parquet + VSS | Lance |
 |-----------|--------------|-------|
